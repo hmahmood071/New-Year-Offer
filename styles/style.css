@@ -1,0 +1,119 @@
+/* hero-section-styles */
+.hero-boss{
+    max-width: max-content;
+    margin: 0 auto;
+    margin-top: 51px;
+    margin-left: 141px;
+    margin-right: 139px;
+}
+.hero-section{
+    background-image: linear-gradient(177deg, rgb(16, 16, 16 ) -1.5%, rgba(16, 16, 16, 0) 100%), url(../images/Banner\ Image.png);
+    background-repeat: no-repeat;
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+    width: 1000px;
+    height: 600px;
+    padding-bottom: 119px;
+    
+}
+.hero-subtitle{
+    font-family: "Merriweather", serif;
+    color: #FFFFFF;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 16px;
+    padding-top: 177px;
+    padding-left: 344px;
+    padding-right: 344px;
+}
+.hero-title{
+    font-family: "Merriweather", serif;
+    color: #FFFFFF;
+    font-size: 72px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 16px;
+}
+/* section-styles */
+.two-boss{
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.section-title{
+    font-family: "Inter", sans-serif;
+    color: #FF0000;
+    font-size: 88px;
+    font-weight: bold;
+    padding-bottom: 48px;
+}
+.section-description{
+    font-family: "Inter", sans-serif;
+    color: #FF0000;
+    font-size: 24px;
+    padding-bottom: 16px;
+}
+.section-subtitle{
+    color: #070211;
+    font-weight: bold;
+    font-size: 48px;
+    padding-bottom: 28.48px;
+}
+#section-image{
+    width: 802.9px;
+    height: 500px;
+    padding-bottom: 139.52px;
+}
+/* section-3-styles */
+.section-three{
+    background-image:linear-gradient(90deg, rgb(16, 16, 16) 1.5%, rgba(16, 16, 16, 0) 100%),url("../images/Vectorrr.png");
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 68.11px 67.23px 126px 138px;
+    border-radius: 16px;
+    margin-bottom: 120px;
+}
+.section-title-3{
+    font-family: "Merriweather", serif;
+    color: #FFFFFF;
+    font-size: 64px;
+}
+.section-description-3{
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+}
+.section-a-3{
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: bold;
+}
+.section-image-3{
+    width: 319.83px;
+    height: 464.66px;
+    padding-right: 138px;
+    padding-left: 39.17px;
+}
+/* next-level-styles*/
+.color-boss{
+    color: blueviolet;
+}
+.color-title{
+    font-family: "Inter", sans-serif;
+    color: #070211;
+    font-weight: 600;
+    font-size: 32px;
+    text-align: center;
+}
+.red{
+    font-family: "Inter", sans-serif;
+    color: #FF0000;
+}
